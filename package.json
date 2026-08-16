@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-forgeloop",
+  "version": "0.0.1",
+  "description": "OpenCode plugin that orchestrates planning and review through ChatGPT Web and implementation through Codex CLI.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.18.9"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdemKao/opencode-forgeloop.git"
+  },
+  "keywords": [
+    "opencode",
+    "chatgpt",
+    "codex",
+    "agent",
+    "workflow",
+    "code-review"
+  ]
+}
